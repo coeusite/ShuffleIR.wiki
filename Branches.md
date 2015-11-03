@@ -1,0 +1,4 @@
+- master: code developing
+- 3ds: 3DS optimization
+- genymotion: code testing
+- mobile: mobile release
