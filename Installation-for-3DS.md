@@ -1,10 +1,8 @@
 ### By Source
 - Clone source code to local:
-For mobile
 ```
-git clone git@github.com:coeusite/ShuffleIR.git && cd ShuffleIR
+git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd ShuffleIR-3DS
 ```
-FOr
 - Install dependencies:
 For linux:
 ```
