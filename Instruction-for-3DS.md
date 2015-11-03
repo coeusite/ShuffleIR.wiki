@@ -32,6 +32,7 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
 1. Obtain a snapshot from Miiverse.
 2. Click button [Import] and import the snapshot to ShuffleIR.
 3. Click button [Export] to export results to ShuffleMove.
+
 ## Unrecognized Icons
 1. Obtain a snapshot from Miiverse.
 2. Click button [Import] and import the snapshot to ShuffleIR.
