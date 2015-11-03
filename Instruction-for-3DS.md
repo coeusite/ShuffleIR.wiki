@@ -41,3 +41,5 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
 ![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon1.png)
 5. Choose corresponding information for this icon and click [Save].
 ![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon2.png)
+6. (Optional) Import the snapshot again.
+7. Press [Save] button to save config.
