@@ -22,7 +22,9 @@ For linux:
 ```
 pip install -r requirements_linux.txt
 ```
+
 For Windows: Not Applicable now.
+
 For Mac: Not Applicable now.
 - Modify config.ini
 ```path to shufflemove = /path/to/your/Shuffle-Move/```
