@@ -1,4 +1,4 @@
-- master: code developing
+- master: main branch
 - 3ds: 3DS optimization
-- genymotion: code testing
+- genymotion: coding & testing
 - mobile: mobile release
