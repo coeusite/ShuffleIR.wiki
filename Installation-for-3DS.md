@@ -6,6 +6,7 @@ and download them to local.
 
 ## By pre-built package (Windows Only)
 - Download pre-built package and unzip it to folder ShuffleIR-3DS 
+- Download and unzip 3ds-addons.zip to ShuffleIR-3DS folder.
 - Modify config.ini
 ```path to shufflemove = /path/to/your/Shuffle-Move/```
 - Run ShuffleIR.exe
