@@ -21,7 +21,9 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
 ```
 3. Install dependencies:
     - For linux:  ```pip install -r requirements_linux.txt```  
-    - For Windows: Not Applicable now.  
+    - For Windows:
+        - wxPython: http://wxpython.org/download.php
+        - Others through pip: ```pip install -r requirements_windows.txt```
     - For Mac: Not Applicable now.  
 4. Modify config.ini
 ```path to shufflemove = /path/to/your/Shuffle-Move/```
@@ -48,9 +50,9 @@ You may modify the timer for certain blocks in Shuffle Move instead of here.
 1. Obtain a snapshot from Miiverse.
 2. Click button [Import] and import the snapshot to ShuffleIR.
 3. Choose [Make New Icon] in the lower-right corner.
-4. Click on the unrecognized icon in the recognized grid 
+4. Click on the unrecognized icon in the recognized grid.  
 ![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon1.png)
-5. Choose corresponding information for this icon and click [Save].
+5. Choose corresponding information for this icon and click [Save].  
 ![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon2.png)
 6. (Optional) Import the snapshot again.
 7. Press [Save] button to save config.
