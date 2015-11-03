@@ -23,6 +23,8 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
     - For linux:  ```pip install -r requirements_linux.txt```  
     - For Windows:
         - wxPython: http://wxpython.org/download.php
+        - (optional) Scipy: http://sourceforge.net/projects/scipy/
+        - (optional) Numpy: http://sourceforge.net/projects/numpy/
         - Others through pip: ```pip install -r requirements_windows.txt```
     - For Mac: Not Applicable now.  
 4. Modify config.ini
