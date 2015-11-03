@@ -12,12 +12,13 @@ and download them to local.
 - Run ShuffleIR.exe
 
 ## By source
+- Install Python 2.7
 - Clone source code to local:
 ```
 git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd ShuffleIR-3DS
 ```
 - Install dependencies:
-For linux:
+For linux:  
 ```
 pip install -r requirements_linux.txt
 ```
