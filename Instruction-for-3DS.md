@@ -42,7 +42,8 @@ Whether there is barriers on board.
 ### Metal Timer
 This one indicates current metal timer. 
 You may modify the timer for certain blocks in Shuffle Move instead of here.
-## Normal Usage
+
+## General Usage
 1. Obtain a snapshot from Miiverse.
 2. Click button [Import] and import the snapshot to ShuffleIR.
 3. Click button [Export] to export results to ShuffleMove.
