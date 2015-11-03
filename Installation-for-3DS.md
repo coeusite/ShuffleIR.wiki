@@ -1,9 +1,14 @@
-Installation
+You can import Poketoru's lower-screen snapshots to ShuffleIR for 3DS 
+and it will recognize it automatically.
+
+You can capture snapshots by Miiverse on 3DS, upload them to Screenshot Album on Miiverse,
+and download them to local.
+
 ## By pre-built package (Windows Only)
-- download pre-built package and unzip it to folder ShuffleIR-3DS
+- Download pre-built package and unzip it to folder ShuffleIR-3DS 
 - Modify config.ini
 ```path to shufflemove = /path/to/your/Shuffle-Move/```
-- run ShuffleIR.exe
+- Run ShuffleIR.exe
 
 ## By source
 - Clone source code to local:
