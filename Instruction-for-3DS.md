@@ -39,4 +39,5 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
 3. Choose [Make New Icon] in the lower-right corner.
 4. Click on the unrecognized icon in the recognized grid 
 ![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon1.png)
-5. Choose corresponding information for this icon.
+5. Choose corresponding information for this icon and click [Save].
+![](https://raw.githubusercontent.com/coeusite/ShuffleIR/3ds/images/newicon2.png)
