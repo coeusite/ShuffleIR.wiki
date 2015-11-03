@@ -18,10 +18,7 @@ and download them to local.
 git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd ShuffleIR-3DS
 ```
 3. Install dependencies:
-    - For linux:  
-```
-pip install -r requirements_linux.txt
-```  
+    - For linux:  ```pip install -r requirements_linux.txt```  
     - For Windows: Not Applicable now.  
     - For Mac: Not Applicable now.  
 4. Modify config.ini
