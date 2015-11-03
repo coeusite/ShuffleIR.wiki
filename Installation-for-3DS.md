@@ -12,20 +12,18 @@ and download them to local.
 - Run ShuffleIR.exe
 
 ## By source
-- Install Python 2.7
-- Clone source code to local:
+1. Install Python 2.7
+2. Clone source code to local:
 ```
 git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd ShuffleIR-3DS
 ```
-- Install dependencies:
-For linux:  
+3. Install dependencies:
+    - For linux:  
 ```
 pip install -r requirements_linux.txt
-```
-
-For Windows: Not Applicable now.
-
-For Mac: Not Applicable now.
-- Modify config.ini
+```  
+    - For Windows: Not Applicable now.  
+    - For Mac: Not Applicable now.  
+4. Modify config.ini
 ```path to shufflemove = /path/to/your/Shuffle-Move/```
-- Run ```python ./ShuffleApp.py```
+5. Run ```python ./ShuffleApp.py```
