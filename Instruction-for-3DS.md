@@ -28,6 +28,17 @@ git clone -b 3ds git@github.com:coeusite/ShuffleIR.git ShuffleIR-3DS && cd Shuff
 5. Run ```python ./ShuffleApp.py```
 
 # Instruction
+## Setting
+General settings are on the left part of ShuffleIR.
+### Stage ID
+Type or choose corresponding stage ID in Shuffle-Move, e.g. 016 for Nidoran-f.
+### Icons on board
+Press [Select Icons] to choose on-board icons.
+### Barriers on board
+Whether there is barriers on board.
+### Metal Timer
+This one indicates current metal timer. 
+You may modify the timer for certain blocks in Shuffle Move instead of here.
 ## Normal Usage
 1. Obtain a snapshot from Miiverse.
 2. Click button [Import] and import the snapshot to ShuffleIR.
